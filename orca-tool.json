@@ -1,0 +1,20 @@
+{
+  "id": "orca-goal-runner",
+  "name": "ORCA Goal Runner",
+  "repo": "https://github.com/henryvn27/orca-goal-runner",
+  "description": "Bounded /goal loops, packs, readiness scoring, progress, and handoff state.",
+  "category": "workflow",
+  "install": {
+    "git": "git clone https://github.com/henryvn27/orca-goal-runner.git"
+  },
+  "verify": "test -f bin/orca && test -f commands/orca-goal.md && test -f skills/orca-goal-mode/SKILL.md",
+  "dependencies": [],
+  "conflicts": [],
+  "provides": [
+    "goal-loop",
+    "loop-packs",
+    "readiness-score"
+  ],
+  "license": "MIT",
+  "source": "Extracted from ORCA so ORCA can become a manager/catalog layer."
+}
